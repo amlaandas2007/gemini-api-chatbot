@@ -1,0 +1,23 @@
+# Gemini API Chatbot
+
+A beginner-level Python project built using the **Google Gemini API**.
+
+This project is part of my learning journey to understand API integration, API key management using environment variables, and generating AI responses using Google's Gemini models.
+
+### Requirements
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+### Environment Setup
+
+Create a `.env` file in the project directory and add your API key:
+
+```env
+GEMINI_API_KEY=your_api_key_here
+```
+
+**Note:** Never upload your `.env` file or expose your API key on GitHub.
